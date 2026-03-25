@@ -1,0 +1,23 @@
+<RCC>
+    <qresource prefix="/new/pictures">
+        <file>pictures/wetcvk.jpg</file>
+        <file>pictures/next_icon.png</file>
+        <file>pictures/pause_icon.png</file>
+        <file>pictures/play_icon.png</file>
+        <file>pictures/stop_icon.png</file>
+        <file>pictures/pre_icon.png</file>
+        <file>pictures/file_icon.png</file>
+        <file>pictures/volume_high_icon.png</file>
+        <file>pictures/volume_low_icon.png</file>
+        <file>pictures/volume_off_icon.png</file>
+        <file>pictures/album_icon.png</file>
+        <file>pictures/loop_icon.png</file>
+        <file>pictures/random_icon.png</file>
+        <file>pictures/singer_icon.png</file>
+        <file>pictures/backGround.jpg</file>
+        <file>pictures/currentLoop_icon.svg</file>
+        <file>pictures/remove_icon.svg</file>
+        <file>pictures/clear_icon.svg</file>
+        <file>pictures/no_image.jpeg</file>
+    </qresource>
+</RCC>
